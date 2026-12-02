@@ -21,6 +21,7 @@ const SocialButton = () => {
   const ENABLE_RSS = siteConfig('ENABLE_RSS')
   const CONTACT_BILIBILI = siteConfig('CONTACT_BILIBILI')
   const CONTACT_YOUTUBE = siteConfig('CONTACT_YOUTUBE')
+  const CONTACT_WEHCHAT_PUBLIC = siteConfig('CONTACT_WEHCHAT_PUBLIC')
 
   const emailIcon = useRef(null)
   const iconClass =
@@ -144,6 +145,15 @@ const SocialButton = () => {
             title={'youtube'}
             href={CONTACT_YOUTUBE}>
             <i className={`${iconClass} fab fa-youtube`} />
+          </a>
+        )}
+        {CONTACT_WEHCHAT_PUBLIC && (
+          <a
+            target='_blank'
+            rel='noreferrer'
+            title={'wechat'}
+            href={CONTACT_WEHCHAT_PUBLIC}>
+            <i className={`${iconClass} fab fa-weixin`} />
           </a>
         )}
       </div>
